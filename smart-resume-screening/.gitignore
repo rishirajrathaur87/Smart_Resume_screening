@@ -1,0 +1,42 @@
+# Environment / secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / uploads (do not commit private resumes)
+data/uploads/
+*.pdf
+*.docx
+!data/sample_resumes/*.pdf
+!data/sample_resumes/*.docx
+
+# Models cache (sentence-transformers downloads)
+models/*.bin
+models/cache/
+
+# Logs
+*.log
